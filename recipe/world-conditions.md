@@ -93,7 +93,7 @@ world_conditions:
     - world_nether
 ```
 
-- 原文件备份在 `plugins/Craftorithm/legacy_backup/enable_worlds/`，转换会重写配方文件，文件里的注释不会保留
+- 转换会重写配方文件，文件里的注释不会保留
 - 转换之后仍残留 `enable_worlds` 的配方会在加载时报错，并在所有世界都不可用
 
 ## 判断时机

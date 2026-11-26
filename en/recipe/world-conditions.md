@@ -93,7 +93,7 @@ world_conditions:
     - world_nether
 ```
 
-- Originals are backed up to `plugins/Craftorithm/legacy_backup/enable_worlds/`. The conversion rewrites the recipe file, so comments in it are not kept.
+- The conversion rewrites the recipe file, so comments in it are not kept.
 - A recipe that still contains `enable_worlds` afterwards is reported on load and becomes unavailable in every world.
 
 ## When Conditions Are Checked

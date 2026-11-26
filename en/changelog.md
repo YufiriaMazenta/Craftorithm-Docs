@@ -11,7 +11,7 @@ This page lists changes since 1.11.1.0. For older versions, see [GitHub Releases
 ### Update Contents
 
 1. Recipe world restrictions have been upgraded to "world conditions". The new `world_conditions` option restricts recipes by in-game time, world difficulty, weather, dimension and moon phase in addition to world name, for every recipe type.
-2. `enable_worlds` has been renamed to `world_conditions.name`. Existing recipe files are converted automatically on startup and backed up to `legacy_backup/enable_worlds`.
+2. `enable_worlds` has been renamed to `world_conditions.name`. Existing recipe files are converted automatically on startup.
 3. Added the API `RecipeApi#canUseInWorld(NamespacedKey, World)` to check whether a recipe is currently available in a given world.
 
 ## 1.16.5.0 <Badge type="info" text="2026-11-18" />
