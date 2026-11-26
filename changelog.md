@@ -11,8 +11,7 @@ title: 更新日志
 ### 更新内容
 
 1. 配方的世界限制升级为「世界条件」，新增 `world_conditions` 配置，除世界名外还可以按游戏内时间、世界难度、天气、维度和月相限制配方，所有配方类型通用
-2. 原来的 `enable_worlds` 更名为 `world_conditions.name`，旧配方文件会在插件启动时自动转换
-3. 新增 API `RecipeApi#canUseInWorld(NamespacedKey, World)`，用于查询配方在指定世界当前是否可用
+2. 新增 API `RecipeApi#canUseInWorld(NamespacedKey, World)`，用于查询配方在指定世界当前是否可用
 
 ## 1.16.5.0 <Badge type="info" text="2026-11-18" />
 
