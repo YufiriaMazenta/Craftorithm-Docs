@@ -10,12 +10,15 @@ This page lists changes since 1.11.1.0. For older versions, see [GitHub Releases
 
 ### Update Contents
 
-1. Fixed errors on Folia when working with menus and running script actions, including returning to a menu after entering a number through a conversation, the `close` action, and trigger script actions fired by async events such as player chat.
-2. Fixed recipe books not updating properly on Folia, including `auto_discover` recipes failing to unlock when created, edited or when a player joins, and errors when syncing recipe books after a recipe is created, removed, disabled or enabled.
-3. Fixed config entries being lost when several admins add or remove custom fuels, or disable or enable recipes, at the same time.
-4. Fixed errors or corrupted group data when several players create or delete recipes in the same recipe group at the same time.
-5. Fixed slow memory growth over long runtimes caused by entity and region scheduled tasks not being released.
-6. Fixed errors on ShreddedPaper when opening a menu's parent page.
+1. Fixed errors on Folia when returning to a menu after entering a number through a conversation.
+2. Fixed errors on Folia when the `close` action runs.
+3. Fixed errors on Folia when a trigger fired by an async event (such as player chat) executes script actions.
+4. Fixed `auto_discover` recipes failing to unlock on Folia when created or edited, and when a player joins.
+5. Fixed errors on Folia when syncing recipe books to other players after a recipe is created, removed, disabled or enabled.
+6. Fixed config entries being lost when several admins add or remove custom fuels, or disable or enable recipes, at the same time.
+7. Fixed errors or corrupted group data when several players create or delete recipes in the same recipe group at the same time.
+8. Fixed slow memory growth over long runtimes caused by entity and region scheduled tasks not being released.
+9. Fixed errors on ShreddedPaper when opening a menu's parent page.
 
 ## 1.16.6.0 <Badge type="info" text="2026-11-26" />
 
