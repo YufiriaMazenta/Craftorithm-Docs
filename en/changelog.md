@@ -6,6 +6,21 @@ title: Changelog
 
 This page lists changes since 1.11.1.0. For older versions, see [GitHub Releases](https://github.com/YufiriaMazenta/Craftorithm/releases).
 
+## 1.16.6.2 <Badge type="info" text="2026-11-29" />
+
+### Update Contents
+
+1. Fixed unlock records being cleared when a player quits before unlocked recipes are restored after joining.
+2. Fixed un-discovered recipes being unlocked again after a plugin reload.
+3. Fixed duplicated or lost records when several saves of recipe unlock progress run at the same time.
+4. Fixed possible errors on Folia when giving items, opening menus, viewing recipe displays and opening the recipe book through commands.
+5. Fixed the same global cooldown trigger firing more than once when several regions trigger it at the same time on Folia.
+6. Fixed item resolution failing while the plugin reloads on Folia.
+7. Fixed `/craftorithm discover` and `/craftorithm undiscover` reporting an incorrect operation count.
+8. Fixed result processors, world conditions, remainders and auto-discover entries not being cleaned up after a recipe is removed or disabled.
+9. Fixed the metrics reporting thread not being released when the plugin shuts down.
+10. Optimized shapeless ingredient matching and anvil recipe matching to be faster with many ingredients.
+
 ## 1.16.6.1 <Badge type="info" text="2026-11-28" />
 
 ### Update Contents
