@@ -6,6 +6,14 @@ title: Changelog
 
 This page lists changes since 1.11.1.0. For older versions, see [GitHub Releases](https://github.com/YufiriaMazenta/Craftorithm/releases).
 
+## 1.16.7.0 <Badge type="info" text="2026-12-02" />
+
+### Update Contents
+
+1. Fixed possible crashes on Folia when reloading the plugin or adding and removing recipes.
+2. Registering a recipe with an id that already exists now overrides the previous one and logs a notice to the console instead of failing.
+3. Removed the `max_reg_recipe_per_tick` option; recipes are now registered in one go on reload instead of per tick.
+
 ## 1.16.6.2 <Badge type="info" text="2026-11-29" />
 
 ### Update Contents

@@ -6,6 +6,14 @@ title: 更新日志
 
 本页记录自 1.11.1.0 起的版本更新内容，更早版本请见 [GitHub Releases](https://github.com/YufiriaMazenta/Craftorithm/releases)。
 
+## 1.16.7.0 <Badge type="info" text="2026-12-02" />
+
+### 更新内容
+
+1. 修复在 Folia 上重载插件或增删配方时服务端可能崩溃的问题
+2. 同一 id 的配方被重复注册时，改为用后注册的覆盖先注册的，并在控制台输出提示
+3. 移除 `max_reg_recipe_per_tick` 配置项，重载时配方一次性注册完成，不再分 tick 逐个注册
+
 ## 1.16.6.2 <Badge type="info" text="2026-11-29" />
 
 ### 更新内容
